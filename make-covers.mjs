@@ -44,7 +44,7 @@ async function findIds(names, type) {
 async function cover(file, badge, t1, t2, accent, ids, sub, nativeFont, names, type) {
   const W = 1280, H = 720, c = createCanvas(W, H), x = c.getContext('2d');
   const posters = [];
-  if (names && names.length) ids = [...ids, ...(await findIds(names, type))];
+  if (names && names.length) ids = [...new Set([...ids, ...(await findIds(names, type))])];
   for (const tt of ids) {
     if (posters.length >= 3) break;
     try { const r = await fetch('https://images.metahub.space/poster/medium/' + tt + '/img'); if (!r.ok) throw 0; posters.push(await loadImage(Buffer.from(await r.arrayBuffer()))); } catch { }
