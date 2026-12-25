@@ -42,7 +42,7 @@ async function findIds(names, type) {
   return out;
 }
 
-async function cover(file, badge, t1, t2, accent, ids, sub, nativeFont, names, type, art) {
+async function cover(file, badge, t1, t2, accent, ids, sub, nativeFont, names, type, art, style) {
   const W = 1280, H = 720, c = createCanvas(W, H), x = c.getContext('2d');
   const posters = [];
   if (names && names.length) ids = [...new Set([...ids, ...(await findIds(names, type))])];
@@ -53,6 +53,7 @@ async function cover(file, badge, t1, t2, accent, ids, sub, nativeFont, names, t
   const hasDesign = [ROOT + 'design-' + file + '.jpg', ROOT + 'design/' + file + '.jpg'].some(p => fs.existsSync(p));
   if (!posters.length && !MOCK && hasDesign) return false;
   if (MOCK) while (posters.length < 3) posters.push(mockPoster(posters.length, accent.length * 30));
+  if (style === 'v2') return drawV2(file, badge, t1, t2, accent, sub, posters, art, nativeFont);
   // background
   x.fillStyle = '#0e0b10'; x.fillRect(0, 0, W, H);
   const hero = posters[0];
@@ -105,11 +106,75 @@ async function cover(file, badge, t1, t2, accent, ids, sub, nativeFont, names, t
   return true;
 }
 
+function shade(hex, f) { const n = parseInt(hex.slice(1), 16); let r = n >> 16, g = (n >> 8) & 255, b = n & 255;
+  const m = v => Math.max(0, Math.min(255, Math.round(f > 0 ? v + (255 - v) * f : v * (1 + f))));
+  return '#' + [m(r), m(g), m(b)].map(v => v.toString(16).padStart(2, '0')).join(''); }
+
+function drawV2(file, badge, t1, t2, accent, sub, posters, art, nativeFont) {
+  const W = 1280, H = 720, c = createCanvas(W, H), x = c.getContext('2d');
+  x.fillStyle = '#07060a'; x.fillRect(0, 0, W, H);
+  if (posters.length) {
+    // tilted poster wall on the right
+    x.save(); x.translate(900, 360); x.rotate(-13 * Math.PI / 180);
+    const pw = 170, ph = 255, gap = 16; let k = 0;
+    for (let row = -2; row <= 2; row++) {
+      const off = (row % 2) * (pw / 2) + (row * 37) % 60;
+      for (let col = -3; col <= 3; col++) {
+        const p = posters[k++ % posters.length];
+        const X = col * (pw + gap) - pw / 2 + off, Y = row * (ph + gap) - ph / 2;
+        x.save(); rr(x, X, Y, pw, ph, 14); x.clip(); x.drawImage(p, X, Y, pw, ph); x.restore();
+      }
+    }
+    x.restore();
+    // accent duotone tint
+    x.save(); x.globalCompositeOperation = 'color'; x.fillStyle = accent; x.globalAlpha = .35; x.fillRect(420, 0, W - 420, H); x.restore();
+    x.save(); x.globalCompositeOperation = 'multiply'; const tg = x.createLinearGradient(0, 0, 0, H); tg.addColorStop(0, shade(accent, -.55)); tg.addColorStop(1, '#000'); x.fillStyle = tg; x.globalAlpha = .55; x.fillRect(0, 0, W, H); x.restore();
+    // hero poster, upright, glowing
+    const hp = posters[0], hw = 250, hh = 375, hx = 860, hy = 172;
+    x.save(); x.shadowColor = accent; x.shadowBlur = 70; rr(x, hx, hy, hw, hh, 22); x.fillStyle = '#000'; x.fill(); x.restore();
+    x.save(); rr(x, hx, hy, hw, hh, 22); x.clip(); x.drawImage(hp, hx, hy, hw, hh); x.restore();
+    x.save(); rr(x, hx, hy, hw, hh, 22); x.lineWidth = 3; x.strokeStyle = 'rgba(255,255,255,.55)'; x.stroke(); x.restore();
+  } else {
+    // abstract aurora + native word
+    for (const [cx, cy, r, col] of [[980, 200, 420, accent], [1150, 600, 360, shade(accent, .35)], [760, 640, 300, shade(accent, -.3)]]) {
+      const g = x.createRadialGradient(cx, cy, 0, cx, cy, r); g.addColorStop(0, col + 'aa'); g.addColorStop(1, 'rgba(0,0,0,0)'); x.fillStyle = g; x.fillRect(0, 0, W, H);
+    }
+    x.save(); x.strokeStyle = 'rgba(255,255,255,.07)'; x.lineWidth = 2;
+    for (let i = 0; i < 14; i++) { x.beginPath(); x.arc(1000, 360, 60 + i * 38, 0, Math.PI * 2); x.stroke(); }
+    x.restore();
+    if (art) { let fs2 = 150; x.font = `800 ${fs2}px Tel`; while (x.measureText(art).width > 520 && fs2 > 40) { fs2 -= 6; x.font = `800 ${fs2}px Tel`; }
+      x.textAlign = 'center'; x.textBaseline = 'middle'; x.shadowColor = accent; x.shadowBlur = 50; x.fillStyle = '#fff'; x.fillText(art, 990, 350); x.shadowBlur = 0; x.textAlign = 'left'; x.textBaseline = 'alphabetic'; }
+  }
+  // left fade for text
+  const lf = x.createLinearGradient(0, 0, 760, 0); lf.addColorStop(0, 'rgba(7,6,10,1)'); lf.addColorStop(.62, 'rgba(7,6,10,.92)'); lf.addColorStop(1, 'rgba(7,6,10,0)');
+  x.fillStyle = lf; x.fillRect(0, 0, 760, H);
+  const bf = x.createLinearGradient(0, H - 160, 0, H); bf.addColorStop(0, 'rgba(7,6,10,0)'); bf.addColorStop(1, 'rgba(7,6,10,.85)'); x.fillStyle = bf; x.fillRect(0, H - 160, W, 160);
+  // accent bar + badge
+  x.fillStyle = accent; rr(x, 80, 182, 8, 58, 4); x.fill();
+  x.font = '800 22px PopB'; x.fillStyle = 'rgba(255,255,255,.92)'; x.fillText(badge.split('').join(String.fromCharCode(8202)), 104, 206);
+  x.font = '500 20px PopM'; x.fillStyle = accent; x.fillText('COLLECTION', 104, 236);
+  // titles
+  const fit = (txt, font, max, size) => { let s = size; do { x.font = `800 ${s}px ${font}`; s -= 4; } while (x.measureText(txt).width > max && s > 40); return s + 4; };
+  const s1 = fit(t1, 'PopB', 600, 118);
+  x.font = `800 ${s1}px PopB`; x.fillStyle = '#fff'; x.fillText(t1, 76, 360);
+  if (t2) { const f2 = nativeFont || 'PopB', s2 = fit(t2, f2, 600, 118); x.font = `800 ${s2}px ${f2}`;
+    const tw = x.measureText(t2).width, gr = x.createLinearGradient(76, 0, 76 + tw, 0); gr.addColorStop(0, shade(accent, .25)); gr.addColorStop(1, shade(accent, -.15));
+    x.fillStyle = gr; x.fillText(t2, 76, 360 + s2 * 1.0); }
+  // chips
+  const chips = String(sub || '').split('·').map(v => v.trim()).filter(Boolean);
+  let cx = 80; const cy = 520; x.font = '500 22px PopM';
+  for (const ch of chips) { const w = x.measureText(ch).width + 34; if (cx + w > 700) break;
+    rr(x, cx, cy, w, 44, 22); x.fillStyle = 'rgba(255,255,255,.08)'; x.fill(); x.strokeStyle = 'rgba(255,255,255,.18)'; x.lineWidth = 1.5; x.stroke();
+    x.fillStyle = 'rgba(255,255,255,.9)'; x.fillText(ch, cx + 17, cy + 30); cx += w + 12; }
+  fs.writeFileSync(OUT + file + '.jpg', c.toBuffer('image/jpeg', 88));
+  return true;
+}
+
 
 let made = 0, copied = 0;
 for (const j of JOBS) {
   let ok = false;
-  try { ok = await cover(j.id, j.badge, j.t1, j.t2, j.accent, j.ids || [], j.sub, j.font, j.names, j.type, j.art); } catch (e) { console.error(j.id, e.message); }
+  try { ok = await cover(j.id, j.badge, j.t1, j.t2, j.accent, j.ids || [], j.sub, j.font, j.names, j.type, j.art, j.style || process.env.STYLE || 'v2'); } catch (e) { console.error(j.id, e.message); }
   if (ok) made++;
   else { const d = [ROOT + 'design-' + j.id + '.jpg', ROOT + 'design/' + j.id + '.jpg'].find(p => fs.existsSync(p)); if (d) { fs.copyFileSync(d, OUT + j.id + '.jpg'); copied++; } }
 }
