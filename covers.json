@@ -837,5 +837,106 @@
    ]
   ],
   "type": "movie"
+ },
+ {
+  "id": "st-te-soap",
+  "badge": "TELUGU TV",
+  "t1": "Daily",
+  "t2": "Serials",
+  "accent": "#ff9f1a",
+  "sub": "Star Maa · Zee Telugu · ETV · Gemini",
+  "ids": [],
+  "names": [
+   [
+    "Brahmamudi",
+    2023
+   ],
+   [
+    "Karthika Deepam",
+    2017
+   ],
+   [
+    "Guppedantha Manasu",
+    2020
+   ],
+   [
+    "Intinti Gruhalakshmi",
+    2020
+   ],
+   [
+    "Gunde Ninda Gudi Gantalu",
+    2024
+   ]
+  ],
+  "type": "series"
+ },
+ {
+  "id": "st-te-talk",
+  "badge": "TELUGU TV",
+  "t1": "Talk",
+  "t2": "Shows",
+  "accent": "#2ee6c8",
+  "sub": "Celebrity chats & interviews",
+  "ids": [
+   "tt15697242"
+  ],
+  "names": [
+   [
+    "Alitho Saradaga",
+    2016
+   ],
+   [
+    "Konchem Touch Lo Unte Chepta",
+    2014
+   ],
+   [
+    "Unstoppable with NBK",
+    2021
+   ]
+  ],
+  "type": "series"
+ },
+ {
+  "id": "st-hi-soap",
+  "badge": "HINDI TV",
+  "t1": "Daily",
+  "t2": "Serials",
+  "accent": "#ff4d8d",
+  "sub": "Star Plus · Zee TV · Sony · Colors",
+  "ids": [],
+  "names": [
+   [
+    "Anupamaa",
+    2020
+   ],
+   [
+    "Yeh Rishta Kya Kehlata Hai",
+    2009
+   ],
+   [
+    "Kundali Bhagya",
+    2017
+   ],
+   [
+    "Taarak Mehta Ka Ooltah Chashmah",
+    2008
+   ]
+  ],
+  "type": "series"
+ },
+ {
+  "id": "st-hi-talk",
+  "badge": "HINDI TV",
+  "t1": "Talk",
+  "t2": "Shows",
+  "accent": "#ffcc33",
+  "sub": "Koffee, Kapil & more",
+  "ids": [
+   "tt0445883",
+   "tt5747326",
+   "tt30003786"
+  ],
+  "names": [],
+  "type": "series"
  }
 ]

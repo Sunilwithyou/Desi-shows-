@@ -1,0 +1,125 @@
+[
+  {
+    "id": "desi.serials",
+    "title": "Serials & Talk Shows",
+    "backdropImageUrl": null,
+    "pinToTop": false,
+    "focusGlowEnabled": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "folders": [
+      {
+        "id": "desi.serials.te-soap",
+        "title": "Telugu Daily Serials",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/st-te-soap.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/st-te-soap.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Telugu Daily Serials",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "te",
+              "withGenres": "10766"
+            }
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "desi.serials.te-talk",
+        "title": "Telugu Talk Shows",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/st-te-talk.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/st-te-talk.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Telugu Talk Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "te",
+              "withGenres": "10767"
+            }
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "desi.serials.hi-soap",
+        "title": "Hindi Daily Serials",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/st-hi-soap.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/st-hi-soap.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Hindi Daily Serials",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "hi",
+              "withGenres": "10766"
+            }
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "desi.serials.hi-talk",
+        "title": "Hindi Talk Shows",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/st-hi-talk.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/st-hi-talk.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Hindi Talk Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "hi",
+              "withGenres": "10767"
+            }
+          }
+        ],
+        "catalogSources": []
+      }
+    ]
+  }
+]
