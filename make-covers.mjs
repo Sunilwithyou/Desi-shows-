@@ -25,14 +25,32 @@ function mockPoster(i, hue) {
 
 function rr(x, X, Y, W, H, R) { x.beginPath(); x.moveTo(X + R, Y); x.arcTo(X + W, Y, X + W, Y + H, R); x.arcTo(X + W, Y + H, X, Y + H, R); x.arcTo(X, Y + H, X, Y, R); x.arcTo(X, Y, X + W, Y, R); x.closePath(); }
 
-async function cover(file, badge, t1, t2, accent, ids, sub, nativeFont) {
+async function findIds(names, type) {
+  const out = [];
+  for (const n of names || []) {
+    const [q, y] = Array.isArray(n) ? n : [n, ''];
+    try {
+      const r = await fetch('https://v3-cinemeta.strem.io/catalog/' + (type || 'movie') + '/top/search=' + encodeURIComponent(q) + '.json');
+      const d = await r.json(); const m = d.metas || [];
+      const norm = t => String(t || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+      const hit = m.find(v => norm(v.name) === norm(q) && (!y || String(v.releaseInfo || v.year || '').startsWith(String(y))))
+        || m.find(v => !y || String(v.releaseInfo || v.year || '').startsWith(String(y)));
+      if (hit && hit.id && hit.id.startsWith('tt')) out.push(hit.id);
+    } catch { }
+  }
+  return out;
+}
+
+async function cover(file, badge, t1, t2, accent, ids, sub, nativeFont, names, type) {
   const W = 1280, H = 720, c = createCanvas(W, H), x = c.getContext('2d');
   const posters = [];
+  if (names && names.length) ids = [...ids, ...(await findIds(names, type))];
   for (const tt of ids) {
     if (posters.length >= 3) break;
     try { const r = await fetch('https://images.metahub.space/poster/medium/' + tt + '/img'); if (!r.ok) throw 0; posters.push(await loadImage(Buffer.from(await r.arrayBuffer()))); } catch { }
   }
-  if (!posters.length && !MOCK) return false;
+  const hasDesign = [ROOT + 'design-' + file + '.jpg', ROOT + 'design/' + file + '.jpg'].some(p => fs.existsSync(p));
+  if (!posters.length && !MOCK && hasDesign) return false;
   if (MOCK) while (posters.length < 3) posters.push(mockPoster(posters.length, accent.length * 30));
   // background
   x.fillStyle = '#0e0b10'; x.fillRect(0, 0, W, H);
@@ -78,7 +96,7 @@ async function cover(file, badge, t1, t2, accent, ids, sub, nativeFont) {
 let made = 0, copied = 0;
 for (const j of JOBS) {
   let ok = false;
-  try { ok = await cover(j.id, j.badge, j.t1, j.t2, j.accent, j.ids || [], j.sub, j.font); } catch (e) { console.error(j.id, e.message); }
+  try { ok = await cover(j.id, j.badge, j.t1, j.t2, j.accent, j.ids || [], j.sub, j.font, j.names, j.type); } catch (e) { console.error(j.id, e.message); }
   if (ok) made++;
   else { const d = [ROOT + 'design-' + j.id + '.jpg', ROOT + 'design/' + j.id + '.jpg'].find(p => fs.existsSync(p)); if (d) { fs.copyFileSync(d, OUT + j.id + '.jpg'); copied++; } }
 }

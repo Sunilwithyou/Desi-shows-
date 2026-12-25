@@ -5,7 +5,7 @@
   "t1": "Netflix",
   "t2": "Shows",
   "accent": "#ff2d3d",
-  "sub": "Telugu \u00b7 Hindi \u00b7 Tamil & more",
+  "sub": "Telugu · Hindi · Tamil & more",
   "ids": [
    "tt15471900",
    "tt6077448",
@@ -20,7 +20,7 @@
   "t1": "Prime Video",
   "t2": "Shows",
   "accent": "#2fc1ff",
-  "sub": "Telugu \u00b7 Hindi \u00b7 Tamil & more",
+  "sub": "Telugu · Hindi · Tamil & more",
   "ids": [
    "tt6473300",
    "tt12004706",
@@ -35,7 +35,7 @@
   "t1": "JioHotstar",
   "t2": "Shows",
   "accent": "#4d7cff",
-  "sub": "Telugu \u00b7 Hindi \u00b7 Tamil & more",
+  "sub": "Telugu · Hindi · Tamil & more",
   "ids": [
    "tt7805494",
    "tt11854694",
@@ -50,7 +50,7 @@
   "t1": "ZEE5",
   "t2": "Shows",
   "accent": "#c53bff",
-  "sub": "Telugu \u00b7 Hindi \u00b7 Tamil & more",
+  "sub": "Telugu · Hindi · Tamil & more",
   "ids": [
    "tt32047599",
    "tt25966494"
@@ -62,7 +62,7 @@
   "t1": "SonyLIV",
   "t2": "Shows",
   "accent": "#ffb020",
-  "sub": "Telugu \u00b7 Hindi \u00b7 Tamil & more",
+  "sub": "Telugu · Hindi · Tamil & more",
   "ids": [
    "tt12392504",
    "tt10530900",
@@ -76,7 +76,7 @@
   "t1": "aha",
   "t2": "Shows",
   "accent": "#ff7a1a",
-  "sub": "Telugu \u00b7 Hindi \u00b7 Tamil & more",
+  "sub": "Telugu · Hindi · Tamil & more",
   "ids": [
    "tt15697242",
    "tt18336500",
@@ -89,7 +89,7 @@
   "t1": "Sun NXT",
   "t2": "Shows",
   "accent": "#ffc400",
-  "sub": "Telugu \u00b7 Hindi \u00b7 Tamil & more",
+  "sub": "Telugu · Hindi · Tamil & more",
   "ids": []
  },
  {
@@ -112,7 +112,7 @@
   "t1": "Reality &",
   "t2": "Bigg Boss",
   "accent": "#ffcc00",
-  "sub": "Telugu \u00b7 Hindi \u00b7 Tamil",
+  "sub": "Telugu · Hindi · Tamil",
   "ids": [
    "tt7805494",
    "tt1281973",
@@ -515,5 +515,331 @@
   "accent": "#ff3d8b",
   "sub": "",
   "ids": []
+ },
+ {
+  "id": "tfi-te",
+  "badge": "TFI MOVIES",
+  "t1": "Telugu",
+  "t2": "Movies",
+  "accent": "#ff9f1a",
+  "sub": "Latest Tollywood hits",
+  "ids": [
+   "tt16539454",
+   "tt12735488",
+   "tt8178634"
+  ],
+  "names": [
+   [
+    "Pushpa 2: The Rule",
+    2024
+   ],
+   [
+    "Kalki 2898-AD",
+    2024
+   ],
+   [
+    "RRR",
+    2022
+   ]
+  ],
+  "type": "movie"
+ },
+ {
+  "id": "tfi-south",
+  "badge": "TELUGU DUBBED",
+  "t1": "Dubbed",
+  "t2": "South",
+  "accent": "#ff4d6d",
+  "sub": "Tamil · Kannada · Malayalam",
+  "ids": [
+   "tt10698680",
+   "tt9179430",
+   "tt7838252"
+  ],
+  "names": [
+   [
+    "K.G.F: Chapter 2",
+    2022
+   ],
+   [
+    "Vikram",
+    2022
+   ],
+   [
+    "Kantara",
+    2022
+   ]
+  ],
+  "type": "movie"
+ },
+ {
+  "id": "tfi-en",
+  "badge": "TELUGU DUBBED",
+  "t1": "Dubbed",
+  "t2": "English",
+  "accent": "#4da3ff",
+  "sub": "Hollywood in Telugu",
+  "ids": [
+   "tt4154796",
+   "tt1630029",
+   "tt10872600"
+  ],
+  "names": [
+   [
+    "Avengers: Endgame",
+    2019
+   ],
+   [
+    "Avatar: The Way of Water",
+    2022
+   ]
+  ],
+  "type": "movie"
+ },
+ {
+  "id": "tfi-hi",
+  "badge": "TELUGU DUBBED",
+  "t1": "Dubbed",
+  "t2": "Hindi",
+  "accent": "#ffcc33",
+  "sub": "Bollywood in Telugu",
+  "ids": [
+   "tt13751694",
+   "tt15354916",
+   "tt12844910"
+  ],
+  "names": [
+   [
+    "Animal",
+    2023
+   ],
+   [
+    "Jawan",
+    2023
+   ],
+   [
+    "Pathaan",
+    2023
+   ]
+  ],
+  "type": "movie"
+ },
+ {
+  "id": "tfi-te-tv",
+  "badge": "TFI SERIES",
+  "t1": "Telugu",
+  "t2": "Series",
+  "accent": "#2ee6a6",
+  "sub": "Web series & originals",
+  "ids": [
+   "tt15471900"
+  ],
+  "names": [
+   [
+    "Rana Naidu",
+    2023
+   ],
+   [
+    "Dhootha",
+    2023
+   ],
+   [
+    "Save the Tigers",
+    2023
+   ]
+  ],
+  "type": "series"
+ },
+ {
+  "id": "tfi-south-tv",
+  "badge": "DUBBED SERIES",
+  "t1": "Series",
+  "t2": "South",
+  "accent": "#ff4d6d",
+  "sub": "Tamil · Malayalam · Kannada",
+  "ids": [],
+  "names": [
+   [
+    "Suzhal: The Vortex",
+    2022
+   ],
+   [
+    "Kerala Crime Files",
+    2023
+   ],
+   [
+    "Vadhandhi: The Fable of Velonie",
+    2022
+   ]
+  ],
+  "type": "series"
+ },
+ {
+  "id": "tfi-en-tv",
+  "badge": "DUBBED SERIES",
+  "t1": "Series",
+  "t2": "English",
+  "accent": "#4da3ff",
+  "sub": "Global hits in Telugu",
+  "ids": [
+   "tt6468322",
+   "tt4574334",
+   "tt10919420"
+  ],
+  "names": [],
+  "type": "series"
+ },
+ {
+  "id": "tfi-hi-tv",
+  "badge": "DUBBED SERIES",
+  "t1": "Series",
+  "t2": "Hindi",
+  "accent": "#ffcc33",
+  "sub": "Hindi originals in Telugu",
+  "ids": [
+   "tt6473300",
+   "tt9544034",
+   "tt6077448"
+  ],
+  "names": [],
+  "type": "series"
+ },
+ {
+  "id": "tfi-bb-2020s",
+  "badge": "BLOCKBUSTERS",
+  "t1": "Telugu",
+  "t2": "2020s",
+  "accent": "#ff9f1a",
+  "sub": "Biggest hits of the decade",
+  "ids": [
+   "tt8178634",
+   "tt9389998",
+   "tt12735488"
+  ],
+  "names": [
+   [
+    "RRR",
+    2022
+   ],
+   [
+    "Pushpa: The Rise",
+    2021
+   ],
+   [
+    "Salaar: Part 1 - Ceasefire",
+    2023
+   ]
+  ],
+  "type": "movie"
+ },
+ {
+  "id": "tfi-bb-2010s",
+  "badge": "BLOCKBUSTERS",
+  "t1": "Telugu",
+  "t2": "2010s",
+  "accent": "#ffcc33",
+  "sub": "Baahubali era classics",
+  "ids": [
+   "tt4849438",
+   "tt2631186",
+   "tt7294534"
+  ],
+  "names": [
+   [
+    "Rangasthalam",
+    2018
+   ],
+   [
+    "Eega",
+    2012
+   ]
+  ],
+  "type": "movie"
+ },
+ {
+  "id": "tfi-bb-2000s",
+  "badge": "BLOCKBUSTERS",
+  "t1": "Telugu",
+  "t2": "2000s",
+  "accent": "#2ee6a6",
+  "sub": "Mass hits of the 2000s",
+  "ids": [
+   "tt1447500"
+  ],
+  "names": [
+   [
+    "Magadheera",
+    2009
+   ],
+   [
+    "Pokiri",
+    2006
+   ],
+   [
+    "Athadu",
+    2005
+   ],
+   [
+    "Arya",
+    2004
+   ]
+  ],
+  "type": "movie"
+ },
+ {
+  "id": "tfi-bb-90s",
+  "badge": "BLOCKBUSTERS",
+  "t1": "Telugu",
+  "t2": "90s",
+  "accent": "#c77dff",
+  "sub": "Golden 90s",
+  "ids": [],
+  "names": [
+   [
+    "Gharana Mogudu",
+    1992
+   ],
+   [
+    "Pelli Sandadi",
+    1996
+   ],
+   [
+    "Ninne Pelladata",
+    1996
+   ],
+   [
+    "Samarasimha Reddy",
+    1999
+   ]
+  ],
+  "type": "movie"
+ },
+ {
+  "id": "tfi-bb-old",
+  "badge": "BLOCKBUSTERS",
+  "t1": "Telugu",
+  "t2": "Classics",
+  "accent": "#e0b070",
+  "sub": "Before 1990",
+  "ids": [],
+  "names": [
+   [
+    "Mayabazar",
+    1957
+   ],
+   [
+    "Shiva",
+    1989
+   ],
+   [
+    "Sankarabharanam",
+    1980
+   ],
+   [
+    "Jagadeka Veerudu Athiloka Sundari",
+    1990
+   ]
+  ],
+  "type": "movie"
  }
 ]
