@@ -42,7 +42,7 @@ async function findIds(names, type) {
   return out;
 }
 
-async function cover(file, badge, t1, t2, accent, ids, sub, nativeFont, names, type) {
+async function cover(file, badge, t1, t2, accent, ids, sub, nativeFont, names, type, art) {
   const W = 1280, H = 720, c = createCanvas(W, H), x = c.getContext('2d');
   const posters = [];
   if (names && names.length) ids = [...new Set([...ids, ...(await findIds(names, type))])];
@@ -75,6 +75,18 @@ async function cover(file, badge, t1, t2, accent, ids, sub, nativeFont, names, t
     x.restore();
     x.save(); x.translate(cx, cy); x.rotate(rot * Math.PI / 180); rr(x, -w / 2, -h / 2, w, h, 18); x.strokeStyle = 'rgba(255,255,255,.18)'; x.lineWidth = 2; x.stroke(); x.restore();
   });
+  if (!posters.length && art) {
+    // no posters: glowing TV frame with native-script word
+    const g2 = x.createRadialGradient(975, 360, 0, 975, 360, 420); g2.addColorStop(0, accent + '55'); g2.addColorStop(1, 'rgba(0,0,0,0)');
+    x.fillStyle = g2; x.fillRect(560, 0, 720, 720);
+    x.save(); x.translate(975, 340); x.rotate(-4 * Math.PI / 180);
+    rr(x, -250, -160, 500, 320, 36); x.fillStyle = 'rgba(255,255,255,.05)'; x.fill();
+    x.lineWidth = 6; x.strokeStyle = accent + 'cc'; x.stroke();
+    x.beginPath(); x.moveTo(-70, 200); x.lineTo(70, 200); x.lineWidth = 8; x.lineCap = 'round'; x.strokeStyle = accent + '99'; x.stroke();
+    let fs2 = 120; x.font = `800 ${fs2}px Tel`; while (x.measureText(art).width > 420 && fs2 > 40) { fs2 -= 6; x.font = `800 ${fs2}px Tel`; }
+    x.textAlign = 'center'; x.textBaseline = 'middle'; x.shadowColor = accent; x.shadowBlur = 30; x.fillStyle = '#fff'; x.fillText(art, 0, 0);
+    x.restore(); x.textAlign = 'left'; x.textBaseline = 'alphabetic';
+  }
   // badge
   x.font = '800 24px PopB';
   const bw = x.measureText(badge).width + 40;
@@ -97,7 +109,7 @@ async function cover(file, badge, t1, t2, accent, ids, sub, nativeFont, names, t
 let made = 0, copied = 0;
 for (const j of JOBS) {
   let ok = false;
-  try { ok = await cover(j.id, j.badge, j.t1, j.t2, j.accent, j.ids || [], j.sub, j.font, j.names, j.type); } catch (e) { console.error(j.id, e.message); }
+  try { ok = await cover(j.id, j.badge, j.t1, j.t2, j.accent, j.ids || [], j.sub, j.font, j.names, j.type, j.art); } catch (e) { console.error(j.id, e.message); }
   if (ok) made++;
   else { const d = [ROOT + 'design-' + j.id + '.jpg', ROOT + 'design/' + j.id + '.jpg'].find(p => fs.existsSync(p)); if (d) { fs.copyFileSync(d, OUT + j.id + '.jpg'); copied++; } }
 }
