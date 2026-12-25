@@ -92,88 +92,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Netflix · Telugu Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "8",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "te"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Netflix · Hindi Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "8",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "hi"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Netflix · Tamil Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "8",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "ta"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Netflix · Malayalam Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "8",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "ml"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Netflix · Kannada Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "8",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "kn"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Netflix · New Indian Movies",
-            "tmdbId": null,
-            "mediaType": "MOVIE",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "8",
-              "watchRegion": "IN",
-              "withOriginCountry": "IN"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}netflix.jpg",
-        "heroBackdropUrl": "{{BASE}}netflix.jpg"
+        "heroBackdropUrl": "{{BASE}}netflix.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "desi-ott-prime",
@@ -261,88 +183,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Prime Video · Telugu Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "119",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "te"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Prime Video · Hindi Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "119",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "hi"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Prime Video · Tamil Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "119",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "ta"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Prime Video · Malayalam Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "119",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "ml"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Prime Video · Kannada Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "119",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "kn"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Prime Video · New Indian Movies",
-            "tmdbId": null,
-            "mediaType": "MOVIE",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "119",
-              "watchRegion": "IN",
-              "withOriginCountry": "IN"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}prime.jpg",
-        "heroBackdropUrl": "{{BASE}}prime.jpg"
+        "heroBackdropUrl": "{{BASE}}prime.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "desi-ott-jiohotstar",
@@ -430,88 +274,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "JioHotstar · Telugu Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "122",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "te"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "JioHotstar · Hindi Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "122",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "hi"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "JioHotstar · Tamil Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "122",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "ta"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "JioHotstar · Malayalam Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "122",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "ml"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "JioHotstar · Kannada Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "122",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "kn"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "JioHotstar · New Indian Movies",
-            "tmdbId": null,
-            "mediaType": "MOVIE",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "122",
-              "watchRegion": "IN",
-              "withOriginCountry": "IN"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}jiohotstar.jpg",
-        "heroBackdropUrl": "{{BASE}}jiohotstar.jpg"
+        "heroBackdropUrl": "{{BASE}}jiohotstar.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "desi-ott-zee5",
@@ -599,88 +365,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "ZEE5 · Telugu Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "232",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "te"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "ZEE5 · Hindi Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "232",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "hi"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "ZEE5 · Tamil Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "232",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "ta"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "ZEE5 · Malayalam Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "232",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "ml"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "ZEE5 · Kannada Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "232",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "kn"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "ZEE5 · New Indian Movies",
-            "tmdbId": null,
-            "mediaType": "MOVIE",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "232",
-              "watchRegion": "IN",
-              "withOriginCountry": "IN"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}zee5.jpg",
-        "heroBackdropUrl": "{{BASE}}zee5.jpg"
+        "heroBackdropUrl": "{{BASE}}zee5.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "desi-ott-sonyliv",
@@ -768,88 +456,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "SonyLIV · Telugu Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "237",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "te"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "SonyLIV · Hindi Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "237",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "hi"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "SonyLIV · Tamil Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "237",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "ta"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "SonyLIV · Malayalam Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "237",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "ml"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "SonyLIV · Kannada Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "237",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "kn"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "SonyLIV · New Indian Movies",
-            "tmdbId": null,
-            "mediaType": "MOVIE",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "237",
-              "watchRegion": "IN",
-              "withOriginCountry": "IN"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}sonyliv.jpg",
-        "heroBackdropUrl": "{{BASE}}sonyliv.jpg"
+        "heroBackdropUrl": "{{BASE}}sonyliv.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "desi-ott-aha",
@@ -898,49 +508,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "aha · Telugu Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "532",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "te"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "aha · Tamil Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "532",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "ta"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "aha · New Indian Movies",
-            "tmdbId": null,
-            "mediaType": "MOVIE",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "532",
-              "watchRegion": "IN",
-              "withOriginCountry": "IN"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}aha.jpg",
-        "heroBackdropUrl": "{{BASE}}aha.jpg"
+        "heroBackdropUrl": "{{BASE}}aha.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "desi-ott-sunnxt",
@@ -1028,88 +599,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Sun NXT · Telugu Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "309",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "te"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Sun NXT · Hindi Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "309",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "hi"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Sun NXT · Tamil Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "309",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "ta"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Sun NXT · Malayalam Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "309",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "ml"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Sun NXT · Kannada Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "309",
-              "watchRegion": "IN",
-              "withOriginalLanguage": "kn"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Sun NXT · New Indian Movies",
-            "tmdbId": null,
-            "mediaType": "MOVIE",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withWatchProviders": "309",
-              "watchRegion": "IN",
-              "withOriginCountry": "IN"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}sunnxt.jpg",
-        "heroBackdropUrl": "{{BASE}}sunnxt.jpg"
+        "heroBackdropUrl": "{{BASE}}sunnxt.jpg",
+        "focusGifEnabled": false
       }
     ]
   },
@@ -1188,70 +681,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Telugu Talk Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withGenres": "10767",
-              "withOriginalLanguage": "te"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Hindi Talk Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withGenres": "10767",
-              "withOriginalLanguage": "hi"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Tamil Talk Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withGenres": "10767",
-              "withOriginalLanguage": "ta"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Malayalam Talk Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withGenres": "10767",
-              "withOriginalLanguage": "ml"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Kannada Talk Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withGenres": "10767",
-              "withOriginalLanguage": "kn"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}talk.jpg",
-        "heroBackdropUrl": "{{BASE}}talk.jpg"
+        "heroBackdropUrl": "{{BASE}}talk.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "desi-reality",
@@ -1321,70 +754,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Telugu Reality & Bigg Boss",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withGenres": "10764",
-              "withOriginalLanguage": "te"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Hindi Reality & Bigg Boss",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withGenres": "10764",
-              "withOriginalLanguage": "hi"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Tamil Reality & Bigg Boss",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withGenres": "10764",
-              "withOriginalLanguage": "ta"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Malayalam Reality & Bigg Boss",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withGenres": "10764",
-              "withOriginalLanguage": "ml"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Kannada Reality & Bigg Boss",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withGenres": "10764",
-              "withOriginalLanguage": "kn"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}realitybb.jpg",
-        "heroBackdropUrl": "{{BASE}}realitybb.jpg"
+        "heroBackdropUrl": "{{BASE}}realitybb.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "desi-comedy",
@@ -1430,46 +803,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Telugu Comedy Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withGenres": "35",
-              "withOriginalLanguage": "te"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Hindi Comedy Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withGenres": "35",
-              "withOriginalLanguage": "hi"
-            }
-          },
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Tamil Comedy Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withGenres": "35",
-              "withOriginalLanguage": "ta"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}comedy.jpg",
-        "heroBackdropUrl": "{{BASE}}comedy.jpg"
+        "heroBackdropUrl": "{{BASE}}comedy.jpg",
+        "focusGifEnabled": false
       }
     ]
   },
@@ -1499,21 +836,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Telugu · Popular",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "te"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}te-popular.jpg",
-        "heroBackdropUrl": "{{BASE}}te-popular.jpg"
+        "heroBackdropUrl": "{{BASE}}te-popular.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "te-drama",
@@ -1535,22 +861,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Telugu · Drama & Serials",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "te",
-              "withGenres": "18"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}te-drama.jpg",
-        "heroBackdropUrl": "{{BASE}}te-drama.jpg"
+        "heroBackdropUrl": "{{BASE}}te-drama.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "te-soap",
@@ -1572,22 +886,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Telugu · Daily Serials",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "te",
-              "withGenres": "10766"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}te-soap.jpg",
-        "heroBackdropUrl": "{{BASE}}te-soap.jpg"
+        "heroBackdropUrl": "{{BASE}}te-soap.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "te-crime",
@@ -1609,22 +911,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Telugu · Crime & Thriller",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "te",
-              "withGenres": "80"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}te-crime.jpg",
-        "heroBackdropUrl": "{{BASE}}te-crime.jpg"
+        "heroBackdropUrl": "{{BASE}}te-crime.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "te-comedy",
@@ -1646,22 +936,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Telugu · Comedy",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "te",
-              "withGenres": "35"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}te-comedy.jpg",
-        "heroBackdropUrl": "{{BASE}}te-comedy.jpg"
+        "heroBackdropUrl": "{{BASE}}te-comedy.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "te-family",
@@ -1683,22 +961,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Telugu · Family",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "te",
-              "withGenres": "10751"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}te-family.jpg",
-        "heroBackdropUrl": "{{BASE}}te-family.jpg"
+        "heroBackdropUrl": "{{BASE}}te-family.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "te-talk",
@@ -1720,22 +986,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Telugu · Talk Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "te",
-              "withGenres": "10767"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}te-talk.jpg",
-        "heroBackdropUrl": "{{BASE}}te-talk.jpg"
+        "heroBackdropUrl": "{{BASE}}te-talk.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "te-reality",
@@ -1757,22 +1011,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Telugu · Reality",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "te",
-              "withGenres": "10764"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}te-reality.jpg",
-        "heroBackdropUrl": "{{BASE}}te-reality.jpg"
+        "heroBackdropUrl": "{{BASE}}te-reality.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "te-kids",
@@ -1794,22 +1036,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Telugu · Kids",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "te",
-              "withGenres": "10762"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}te-kids.jpg",
-        "heroBackdropUrl": "{{BASE}}te-kids.jpg"
+        "heroBackdropUrl": "{{BASE}}te-kids.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "te-top",
@@ -1831,22 +1061,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Telugu · Top Rated",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "vote_average.desc",
-            "filters": {
-              "withOriginalLanguage": "te",
-              "voteCountGte": 15
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}te-top.jpg",
-        "heroBackdropUrl": "{{BASE}}te-top.jpg"
+        "heroBackdropUrl": "{{BASE}}te-top.jpg",
+        "focusGifEnabled": false
       }
     ],
     "backdropImageUrl": "{{BASE}}telugu.jpg"
@@ -1877,21 +1095,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Hindi · Popular",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "hi"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}hi-popular.jpg",
-        "heroBackdropUrl": "{{BASE}}hi-popular.jpg"
+        "heroBackdropUrl": "{{BASE}}hi-popular.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "hi-drama",
@@ -1913,22 +1120,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Hindi · Drama & Serials",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "hi",
-              "withGenres": "18"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}hi-drama.jpg",
-        "heroBackdropUrl": "{{BASE}}hi-drama.jpg"
+        "heroBackdropUrl": "{{BASE}}hi-drama.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "hi-soap",
@@ -1950,22 +1145,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Hindi · Daily Serials",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "hi",
-              "withGenres": "10766"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}hi-soap.jpg",
-        "heroBackdropUrl": "{{BASE}}hi-soap.jpg"
+        "heroBackdropUrl": "{{BASE}}hi-soap.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "hi-crime",
@@ -1987,22 +1170,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Hindi · Crime & Thriller",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "hi",
-              "withGenres": "80"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}hi-crime.jpg",
-        "heroBackdropUrl": "{{BASE}}hi-crime.jpg"
+        "heroBackdropUrl": "{{BASE}}hi-crime.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "hi-comedy",
@@ -2024,22 +1195,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Hindi · Comedy",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "hi",
-              "withGenres": "35"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}hi-comedy.jpg",
-        "heroBackdropUrl": "{{BASE}}hi-comedy.jpg"
+        "heroBackdropUrl": "{{BASE}}hi-comedy.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "hi-family",
@@ -2061,22 +1220,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Hindi · Family",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "hi",
-              "withGenres": "10751"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}hi-family.jpg",
-        "heroBackdropUrl": "{{BASE}}hi-family.jpg"
+        "heroBackdropUrl": "{{BASE}}hi-family.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "hi-talk",
@@ -2098,22 +1245,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Hindi · Talk Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "hi",
-              "withGenres": "10767"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}hi-talk.jpg",
-        "heroBackdropUrl": "{{BASE}}hi-talk.jpg"
+        "heroBackdropUrl": "{{BASE}}hi-talk.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "hi-reality",
@@ -2135,22 +1270,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Hindi · Reality",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "hi",
-              "withGenres": "10764"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}hi-reality.jpg",
-        "heroBackdropUrl": "{{BASE}}hi-reality.jpg"
+        "heroBackdropUrl": "{{BASE}}hi-reality.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "hi-kids",
@@ -2172,22 +1295,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Hindi · Kids",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "hi",
-              "withGenres": "10762"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}hi-kids.jpg",
-        "heroBackdropUrl": "{{BASE}}hi-kids.jpg"
+        "heroBackdropUrl": "{{BASE}}hi-kids.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "hi-top",
@@ -2209,22 +1320,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Hindi · Top Rated",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "vote_average.desc",
-            "filters": {
-              "withOriginalLanguage": "hi",
-              "voteCountGte": 15
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}hi-top.jpg",
-        "heroBackdropUrl": "{{BASE}}hi-top.jpg"
+        "heroBackdropUrl": "{{BASE}}hi-top.jpg",
+        "focusGifEnabled": false
       }
     ],
     "backdropImageUrl": "{{BASE}}hindi.jpg"
@@ -2255,21 +1354,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Tamil · Popular",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "ta"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}ta-popular.jpg",
-        "heroBackdropUrl": "{{BASE}}ta-popular.jpg"
+        "heroBackdropUrl": "{{BASE}}ta-popular.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "ta-drama",
@@ -2291,22 +1379,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Tamil · Drama & Serials",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "ta",
-              "withGenres": "18"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}ta-drama.jpg",
-        "heroBackdropUrl": "{{BASE}}ta-drama.jpg"
+        "heroBackdropUrl": "{{BASE}}ta-drama.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "ta-soap",
@@ -2328,22 +1404,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Tamil · Daily Serials",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "ta",
-              "withGenres": "10766"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}ta-soap.jpg",
-        "heroBackdropUrl": "{{BASE}}ta-soap.jpg"
+        "heroBackdropUrl": "{{BASE}}ta-soap.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "ta-crime",
@@ -2365,22 +1429,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Tamil · Crime & Thriller",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "ta",
-              "withGenres": "80"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}ta-crime.jpg",
-        "heroBackdropUrl": "{{BASE}}ta-crime.jpg"
+        "heroBackdropUrl": "{{BASE}}ta-crime.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "ta-comedy",
@@ -2402,22 +1454,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Tamil · Comedy",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "ta",
-              "withGenres": "35"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}ta-comedy.jpg",
-        "heroBackdropUrl": "{{BASE}}ta-comedy.jpg"
+        "heroBackdropUrl": "{{BASE}}ta-comedy.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "ta-family",
@@ -2439,22 +1479,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Tamil · Family",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "ta",
-              "withGenres": "10751"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}ta-family.jpg",
-        "heroBackdropUrl": "{{BASE}}ta-family.jpg"
+        "heroBackdropUrl": "{{BASE}}ta-family.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "ta-talk",
@@ -2476,22 +1504,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Tamil · Talk Shows",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "ta",
-              "withGenres": "10767"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}ta-talk.jpg",
-        "heroBackdropUrl": "{{BASE}}ta-talk.jpg"
+        "heroBackdropUrl": "{{BASE}}ta-talk.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "ta-reality",
@@ -2513,22 +1529,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Tamil · Reality",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "ta",
-              "withGenres": "10764"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}ta-reality.jpg",
-        "heroBackdropUrl": "{{BASE}}ta-reality.jpg"
+        "heroBackdropUrl": "{{BASE}}ta-reality.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "ta-kids",
@@ -2550,22 +1554,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Tamil · Kids",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "popularity.desc",
-            "filters": {
-              "withOriginalLanguage": "ta",
-              "withGenres": "10762"
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}ta-kids.jpg",
-        "heroBackdropUrl": "{{BASE}}ta-kids.jpg"
+        "heroBackdropUrl": "{{BASE}}ta-kids.jpg",
+        "focusGifEnabled": false
       },
       {
         "id": "ta-top",
@@ -2587,22 +1579,10 @@
             }
           }
         ],
-        "catalogSources": [
-          {
-            "provider": "tmdb",
-            "tmdbSourceType": "DISCOVER",
-            "title": "Tamil · Top Rated",
-            "tmdbId": null,
-            "mediaType": "TV",
-            "sortBy": "vote_average.desc",
-            "filters": {
-              "withOriginalLanguage": "ta",
-              "voteCountGte": 15
-            }
-          }
-        ],
+        "catalogSources": [],
         "coverImageUrl": "{{BASE}}ta-top.jpg",
-        "heroBackdropUrl": "{{BASE}}ta-top.jpg"
+        "heroBackdropUrl": "{{BASE}}ta-top.jpg",
+        "focusGifEnabled": false
       }
     ],
     "backdropImageUrl": "{{BASE}}tamil.jpg"

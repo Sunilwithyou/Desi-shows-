@@ -1,0 +1,2047 @@
+[
+  {
+    "id": "desi-ott",
+    "title": "Desi OTT",
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "pinToTop": true,
+    "folders": [
+      {
+        "id": "desi-ott-netflix",
+        "title": "Netflix",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Netflix · Telugu Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "8",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "te"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Netflix · Hindi Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "8",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "hi"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Netflix · Tamil Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "8",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "ta"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Netflix · Malayalam Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "8",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "ml"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Netflix · Kannada Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "8",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "kn"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Netflix · New Indian Movies",
+            "tmdbId": null,
+            "mediaType": "MOVIE",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "8",
+              "watchRegion": "IN",
+              "withOriginCountry": "IN"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/netflix.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/netflix.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "desi-ott-prime",
+        "title": "Prime Video",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Prime Video · Telugu Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "119",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "te"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Prime Video · Hindi Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "119",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "hi"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Prime Video · Tamil Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "119",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "ta"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Prime Video · Malayalam Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "119",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "ml"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Prime Video · Kannada Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "119",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "kn"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Prime Video · New Indian Movies",
+            "tmdbId": null,
+            "mediaType": "MOVIE",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "119",
+              "watchRegion": "IN",
+              "withOriginCountry": "IN"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/prime.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/prime.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "desi-ott-jiohotstar",
+        "title": "JioHotstar",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "JioHotstar · Telugu Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "122",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "te"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "JioHotstar · Hindi Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "122",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "hi"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "JioHotstar · Tamil Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "122",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "ta"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "JioHotstar · Malayalam Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "122",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "ml"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "JioHotstar · Kannada Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "122",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "kn"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "JioHotstar · New Indian Movies",
+            "tmdbId": null,
+            "mediaType": "MOVIE",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "122",
+              "watchRegion": "IN",
+              "withOriginCountry": "IN"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/jiohotstar.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/jiohotstar.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "desi-ott-zee5",
+        "title": "ZEE5",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "ZEE5 · Telugu Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "232",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "te"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "ZEE5 · Hindi Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "232",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "hi"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "ZEE5 · Tamil Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "232",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "ta"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "ZEE5 · Malayalam Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "232",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "ml"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "ZEE5 · Kannada Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "232",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "kn"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "ZEE5 · New Indian Movies",
+            "tmdbId": null,
+            "mediaType": "MOVIE",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "232",
+              "watchRegion": "IN",
+              "withOriginCountry": "IN"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/zee5.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/zee5.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "desi-ott-sonyliv",
+        "title": "SonyLIV",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "SonyLIV · Telugu Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "237",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "te"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "SonyLIV · Hindi Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "237",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "hi"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "SonyLIV · Tamil Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "237",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "ta"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "SonyLIV · Malayalam Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "237",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "ml"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "SonyLIV · Kannada Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "237",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "kn"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "SonyLIV · New Indian Movies",
+            "tmdbId": null,
+            "mediaType": "MOVIE",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "237",
+              "watchRegion": "IN",
+              "withOriginCountry": "IN"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/sonyliv.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/sonyliv.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "desi-ott-aha",
+        "title": "aha",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "aha · Telugu Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "532",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "te"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "aha · Tamil Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "532",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "ta"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "aha · New Indian Movies",
+            "tmdbId": null,
+            "mediaType": "MOVIE",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "532",
+              "watchRegion": "IN",
+              "withOriginCountry": "IN"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/aha.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/aha.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "desi-ott-sunnxt",
+        "title": "Sun NXT",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Sun NXT · Telugu Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "309",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "te"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Sun NXT · Hindi Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "309",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "hi"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Sun NXT · Tamil Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "309",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "ta"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Sun NXT · Malayalam Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "309",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "ml"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Sun NXT · Kannada Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "309",
+              "watchRegion": "IN",
+              "withOriginalLanguage": "kn"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Sun NXT · New Indian Movies",
+            "tmdbId": null,
+            "mediaType": "MOVIE",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withWatchProviders": "309",
+              "watchRegion": "IN",
+              "withOriginCountry": "IN"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/sunnxt.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/sunnxt.jpg",
+        "focusGifEnabled": false
+      }
+    ]
+  },
+  {
+    "id": "desi-specials",
+    "title": "Talk, Reality & Bigg Boss",
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "pinToTop": false,
+    "folders": [
+      {
+        "id": "desi-talk",
+        "title": "Talk Shows",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Telugu Talk Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withGenres": "10767",
+              "withOriginalLanguage": "te"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Hindi Talk Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withGenres": "10767",
+              "withOriginalLanguage": "hi"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Tamil Talk Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withGenres": "10767",
+              "withOriginalLanguage": "ta"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Malayalam Talk Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withGenres": "10767",
+              "withOriginalLanguage": "ml"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Kannada Talk Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withGenres": "10767",
+              "withOriginalLanguage": "kn"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/talk.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/talk.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "desi-reality",
+        "title": "Reality & Bigg Boss",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Telugu Reality & Bigg Boss",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withGenres": "10764",
+              "withOriginalLanguage": "te"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Hindi Reality & Bigg Boss",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withGenres": "10764",
+              "withOriginalLanguage": "hi"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Tamil Reality & Bigg Boss",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withGenres": "10764",
+              "withOriginalLanguage": "ta"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Malayalam Reality & Bigg Boss",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withGenres": "10764",
+              "withOriginalLanguage": "ml"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Kannada Reality & Bigg Boss",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withGenres": "10764",
+              "withOriginalLanguage": "kn"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/realitybb.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/realitybb.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "desi-comedy",
+        "title": "Comedy Shows",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Telugu Comedy Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withGenres": "35",
+              "withOriginalLanguage": "te"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Hindi Comedy Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withGenres": "35",
+              "withOriginalLanguage": "hi"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Tamil Comedy Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withGenres": "35",
+              "withOriginalLanguage": "ta"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/comedy.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/comedy.jpg",
+        "focusGifEnabled": false
+      }
+    ]
+  },
+  {
+    "id": "desi-te",
+    "title": "Telugu Shows",
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "pinToTop": false,
+    "folders": [
+      {
+        "id": "te-popular",
+        "title": "Popular",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Telugu · Popular",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "te"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/te-popular.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/te-popular.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "te-drama",
+        "title": "Drama & Serials",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Telugu · Drama & Serials",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "te",
+              "withGenres": "18"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/te-drama.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/te-drama.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "te-soap",
+        "title": "Daily Serials",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Telugu · Daily Serials",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "te",
+              "withGenres": "10766"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/te-soap.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/te-soap.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "te-crime",
+        "title": "Crime & Thriller",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Telugu · Crime & Thriller",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "te",
+              "withGenres": "80"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/te-crime.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/te-crime.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "te-comedy",
+        "title": "Comedy",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Telugu · Comedy",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "te",
+              "withGenres": "35"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/te-comedy.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/te-comedy.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "te-family",
+        "title": "Family",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Telugu · Family",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "te",
+              "withGenres": "10751"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/te-family.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/te-family.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "te-talk",
+        "title": "Talk Shows",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Telugu · Talk Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "te",
+              "withGenres": "10767"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/te-talk.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/te-talk.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "te-reality",
+        "title": "Reality",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Telugu · Reality",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "te",
+              "withGenres": "10764"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/te-reality.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/te-reality.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "te-kids",
+        "title": "Kids",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Telugu · Kids",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "te",
+              "withGenres": "10762"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/te-kids.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/te-kids.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "te-top",
+        "title": "Top Rated",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Telugu · Top Rated",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withOriginalLanguage": "te",
+              "voteCountGte": 15
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/te-top.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/te-top.jpg",
+        "focusGifEnabled": false
+      }
+    ],
+    "backdropImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/telugu.jpg"
+  },
+  {
+    "id": "desi-hi",
+    "title": "Hindi Shows",
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "pinToTop": false,
+    "folders": [
+      {
+        "id": "hi-popular",
+        "title": "Popular",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Hindi · Popular",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "hi"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/hi-popular.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/hi-popular.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "hi-drama",
+        "title": "Drama & Serials",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Hindi · Drama & Serials",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "hi",
+              "withGenres": "18"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/hi-drama.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/hi-drama.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "hi-soap",
+        "title": "Daily Serials",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Hindi · Daily Serials",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "hi",
+              "withGenres": "10766"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/hi-soap.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/hi-soap.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "hi-crime",
+        "title": "Crime & Thriller",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Hindi · Crime & Thriller",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "hi",
+              "withGenres": "80"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/hi-crime.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/hi-crime.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "hi-comedy",
+        "title": "Comedy",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Hindi · Comedy",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "hi",
+              "withGenres": "35"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/hi-comedy.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/hi-comedy.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "hi-family",
+        "title": "Family",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Hindi · Family",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "hi",
+              "withGenres": "10751"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/hi-family.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/hi-family.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "hi-talk",
+        "title": "Talk Shows",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Hindi · Talk Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "hi",
+              "withGenres": "10767"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/hi-talk.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/hi-talk.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "hi-reality",
+        "title": "Reality",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Hindi · Reality",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "hi",
+              "withGenres": "10764"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/hi-reality.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/hi-reality.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "hi-kids",
+        "title": "Kids",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Hindi · Kids",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "hi",
+              "withGenres": "10762"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/hi-kids.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/hi-kids.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "hi-top",
+        "title": "Top Rated",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Hindi · Top Rated",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withOriginalLanguage": "hi",
+              "voteCountGte": 15
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/hi-top.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/hi-top.jpg",
+        "focusGifEnabled": false
+      }
+    ],
+    "backdropImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/hindi.jpg"
+  },
+  {
+    "id": "desi-ta",
+    "title": "Tamil Shows",
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "pinToTop": false,
+    "folders": [
+      {
+        "id": "ta-popular",
+        "title": "Popular",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Tamil · Popular",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ta"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/ta-popular.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/ta-popular.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "ta-drama",
+        "title": "Drama & Serials",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Tamil · Drama & Serials",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ta",
+              "withGenres": "18"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/ta-drama.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/ta-drama.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "ta-soap",
+        "title": "Daily Serials",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Tamil · Daily Serials",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ta",
+              "withGenres": "10766"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/ta-soap.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/ta-soap.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "ta-crime",
+        "title": "Crime & Thriller",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Tamil · Crime & Thriller",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ta",
+              "withGenres": "80"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/ta-crime.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/ta-crime.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "ta-comedy",
+        "title": "Comedy",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Tamil · Comedy",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ta",
+              "withGenres": "35"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/ta-comedy.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/ta-comedy.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "ta-family",
+        "title": "Family",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Tamil · Family",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ta",
+              "withGenres": "10751"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/ta-family.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/ta-family.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "ta-talk",
+        "title": "Talk Shows",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Tamil · Talk Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ta",
+              "withGenres": "10767"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/ta-talk.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/ta-talk.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "ta-reality",
+        "title": "Reality",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Tamil · Reality",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ta",
+              "withGenres": "10764"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/ta-reality.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/ta-reality.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "ta-kids",
+        "title": "Kids",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Tamil · Kids",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "ta",
+              "withGenres": "10762"
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/ta-kids.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/ta-kids.jpg",
+        "focusGifEnabled": false
+      },
+      {
+        "id": "ta-top",
+        "title": "Top Rated",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "coverEmoji": "",
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Tamil · Top Rated",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "withOriginalLanguage": "ta",
+              "voteCountGte": 15
+            }
+          }
+        ],
+        "catalogSources": [],
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/ta-top.jpg",
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/ta-top.jpg",
+        "focusGifEnabled": false
+      }
+    ],
+    "backdropImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tamil.jpg"
+  },
+  {
+    "id": "community.tfi.movies",
+    "title": "TFI Movies",
+    "backdropImageUrl": null,
+    "pinToTop": false,
+    "focusGlowEnabled": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "folders": [
+      {
+        "id": "community.tfi.movies.te",
+        "title": "Telugu Movies",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-te.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-te.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "LIST",
+            "title": "Telugu Movies",
+            "tmdbId": 8706448,
+            "mediaType": "MOVIE",
+            "sortBy": "original"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "community.tfi.movies.south",
+        "title": "Telugu Dubbed: South",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-south.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-south.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "LIST",
+            "title": "Telugu Dubbed: South",
+            "tmdbId": 8706449,
+            "mediaType": "MOVIE",
+            "sortBy": "original"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "community.tfi.movies.en",
+        "title": "Telugu Dubbed: English",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-en.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-en.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "LIST",
+            "title": "Telugu Dubbed: English",
+            "tmdbId": 8706450,
+            "mediaType": "MOVIE",
+            "sortBy": "original"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "community.tfi.movies.hi",
+        "title": "Telugu Dubbed: Hindi",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-hi.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-hi.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "LIST",
+            "title": "Telugu Dubbed: Hindi",
+            "tmdbId": 8706451,
+            "mediaType": "MOVIE",
+            "sortBy": "original"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "community.tfi.movies.te-tv",
+        "title": "Telugu Series",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-te-tv.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-te-tv.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "LIST",
+            "title": "Telugu Series",
+            "tmdbId": 8713247,
+            "mediaType": "TV",
+            "sortBy": "original"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "community.tfi.movies.south-tv",
+        "title": "Telugu Dubbed Series: South",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-south-tv.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-south-tv.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "LIST",
+            "title": "Telugu Dubbed Series: South",
+            "tmdbId": 8713248,
+            "mediaType": "TV",
+            "sortBy": "original"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "community.tfi.movies.en-tv",
+        "title": "Telugu Dubbed Series: English",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-en-tv.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-en-tv.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "LIST",
+            "title": "Telugu Dubbed Series: English",
+            "tmdbId": 8713249,
+            "mediaType": "TV",
+            "sortBy": "original"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "community.tfi.movies.hi-tv",
+        "title": "Telugu Dubbed Series: Hindi",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-hi-tv.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-hi-tv.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "LIST",
+            "title": "Telugu Dubbed Series: Hindi",
+            "tmdbId": 8713250,
+            "mediaType": "TV",
+            "sortBy": "original"
+          }
+        ],
+        "catalogSources": []
+      }
+    ]
+  },
+  {
+    "id": "community.tfi.blockbusters",
+    "title": "Telugu Blockbusters",
+    "backdropImageUrl": null,
+    "pinToTop": false,
+    "focusGlowEnabled": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "folders": [
+      {
+        "id": "community.tfi.blockbusters.bb-2020s",
+        "title": "Telugu Blockbusters: 2020s",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-bb-2020s.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-bb-2020s.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "LIST",
+            "title": "Telugu Blockbusters: 2020s",
+            "tmdbId": 8724788,
+            "mediaType": "MOVIE",
+            "sortBy": "original"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "community.tfi.blockbusters.bb-2010s",
+        "title": "Telugu Blockbusters: 2010s",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-bb-2010s.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-bb-2010s.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "LIST",
+            "title": "Telugu Blockbusters: 2010s",
+            "tmdbId": 8724789,
+            "mediaType": "MOVIE",
+            "sortBy": "original"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "community.tfi.blockbusters.bb-2000s",
+        "title": "Telugu Blockbusters: 2000s",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-bb-2000s.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-bb-2000s.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "LIST",
+            "title": "Telugu Blockbusters: 2000s",
+            "tmdbId": 8724790,
+            "mediaType": "MOVIE",
+            "sortBy": "original"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "community.tfi.blockbusters.bb-90s",
+        "title": "Telugu Blockbusters: 90s",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-bb-90s.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-bb-90s.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "LIST",
+            "title": "Telugu Blockbusters: 90s",
+            "tmdbId": 8724791,
+            "mediaType": "MOVIE",
+            "sortBy": "original"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "community.tfi.blockbusters.bb-old",
+        "title": "Telugu Blockbusters: Before 1990",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-bb-old.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-bb-old.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "LIST",
+            "title": "Telugu Blockbusters: Before 1990",
+            "tmdbId": 8724792,
+            "mediaType": "MOVIE",
+            "sortBy": "original"
+          }
+        ],
+        "catalogSources": []
+      }
+    ]
+  },
+  {
+    "id": "desi.serials",
+    "title": "Serials & Talk Shows",
+    "backdropImageUrl": null,
+    "pinToTop": false,
+    "focusGlowEnabled": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "folders": [
+      {
+        "id": "desi.serials.te-soap",
+        "title": "Telugu Daily Serials",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/st-te-soap.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/st-te-soap.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Telugu Daily Serials",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "te",
+              "withGenres": "10766"
+            }
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "desi.serials.te-talk",
+        "title": "Telugu Talk Shows",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/st-te-talk.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/st-te-talk.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Telugu Talk Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "te",
+              "withGenres": "10767"
+            }
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "desi.serials.hi-soap",
+        "title": "Hindi Daily Serials",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/st-hi-soap.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/st-hi-soap.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Hindi Daily Serials",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "hi",
+              "withGenres": "10766"
+            }
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "desi.serials.hi-talk",
+        "title": "Hindi Talk Shows",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/st-hi-talk.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/st-hi-talk.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Hindi Talk Shows",
+            "tmdbId": null,
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "withOriginalLanguage": "hi",
+              "withGenres": "10767"
+            }
+          }
+        ],
+        "catalogSources": []
+      }
+    ]
+  }
+]
