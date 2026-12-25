@@ -523,25 +523,8 @@
   "t2": "Movies",
   "accent": "#ff9f1a",
   "sub": "Latest Tollywood hits",
-  "ids": [
-   "tt16539454",
-   "tt12735488",
-   "tt8178634"
-  ],
-  "names": [
-   [
-    "Pushpa 2: The Rule",
-    2024
-   ],
-   [
-    "Kalki 2898-AD",
-    2024
-   ],
-   [
-    "RRR",
-    2022
-   ]
-  ],
+  "ids": [],
+  "names": [],
   "type": "movie"
  },
  {
@@ -551,25 +534,8 @@
   "t2": "South",
   "accent": "#ff4d6d",
   "sub": "Tamil · Kannada · Malayalam",
-  "ids": [
-   "tt10698680",
-   "tt9179430",
-   "tt7838252"
-  ],
-  "names": [
-   [
-    "K.G.F: Chapter 2",
-    2022
-   ],
-   [
-    "Vikram",
-    2022
-   ],
-   [
-    "Kantara",
-    2022
-   ]
-  ],
+  "ids": [],
+  "names": [],
   "type": "movie"
  },
  {
@@ -579,21 +545,8 @@
   "t2": "English",
   "accent": "#4da3ff",
   "sub": "Hollywood in Telugu",
-  "ids": [
-   "tt4154796",
-   "tt1630029",
-   "tt10872600"
-  ],
-  "names": [
-   [
-    "Avengers: Endgame",
-    2019
-   ],
-   [
-    "Avatar: The Way of Water",
-    2022
-   ]
-  ],
+  "ids": [],
+  "names": [],
   "type": "movie"
  },
  {
@@ -603,25 +556,8 @@
   "t2": "Hindi",
   "accent": "#ffcc33",
   "sub": "Bollywood in Telugu",
-  "ids": [
-   "tt13751694",
-   "tt15354916",
-   "tt12844910"
-  ],
-  "names": [
-   [
-    "Animal",
-    2023
-   ],
-   [
-    "Jawan",
-    2023
-   ],
-   [
-    "Pathaan",
-    2023
-   ]
-  ],
+  "ids": [],
+  "names": [],
   "type": "movie"
  },
  {
@@ -632,20 +568,7 @@
   "accent": "#2ee6a6",
   "sub": "Web series & originals",
   "ids": [],
-  "names": [
-   [
-    "Rana Naidu",
-    2023
-   ],
-   [
-    "Dhootha",
-    2023
-   ],
-   [
-    "Save the Tigers",
-    2023
-   ]
-  ],
+  "names": [],
   "type": "series"
  },
  {
@@ -656,20 +579,7 @@
   "accent": "#ff4d6d",
   "sub": "Tamil · Malayalam · Kannada",
   "ids": [],
-  "names": [
-   [
-    "Suzhal: The Vortex",
-    2022
-   ],
-   [
-    "Kerala Crime Files",
-    2023
-   ],
-   [
-    "Vadhandhi: The Fable of Velonie",
-    2022
-   ]
-  ],
+  "names": [],
   "type": "series"
  },
  {
@@ -679,11 +589,7 @@
   "t2": "English",
   "accent": "#4da3ff",
   "sub": "Global hits in Telugu",
-  "ids": [
-   "tt6468322",
-   "tt4574334",
-   "tt10919420"
-  ],
+  "ids": [],
   "names": [],
   "type": "series"
  },
@@ -694,11 +600,7 @@
   "t2": "Hindi",
   "accent": "#ffcc33",
   "sub": "Hindi originals in Telugu",
-  "ids": [
-   "tt6473300",
-   "tt9544034",
-   "tt6077448"
-  ],
+  "ids": [],
   "names": [],
   "type": "series"
  },
@@ -709,25 +611,8 @@
   "t2": "2020s",
   "accent": "#ff9f1a",
   "sub": "Biggest hits of the decade",
-  "ids": [
-   "tt8178634",
-   "tt9389998",
-   "tt12735488"
-  ],
-  "names": [
-   [
-    "RRR",
-    2022
-   ],
-   [
-    "Pushpa: The Rise",
-    2021
-   ],
-   [
-    "Salaar: Part 1 - Ceasefire",
-    2023
-   ]
-  ],
+  "ids": [],
+  "names": [],
   "type": "movie"
  },
  {
@@ -737,21 +622,8 @@
   "t2": "2010s",
   "accent": "#ffcc33",
   "sub": "Baahubali era classics",
-  "ids": [
-   "tt4849438",
-   "tt2631186",
-   "tt7294534"
-  ],
-  "names": [
-   [
-    "Rangasthalam",
-    2018
-   ],
-   [
-    "Eega",
-    2012
-   ]
-  ],
+  "ids": [],
+  "names": [],
   "type": "movie"
  },
  {
@@ -762,24 +634,7 @@
   "accent": "#2ee6a6",
   "sub": "Mass hits of the 2000s",
   "ids": [],
-  "names": [
-   [
-    "Magadheera",
-    2009
-   ],
-   [
-    "Pokiri",
-    2006
-   ],
-   [
-    "Athadu",
-    2005
-   ],
-   [
-    "Arya",
-    2004
-   ]
-  ],
+  "names": [],
   "type": "movie"
  },
  {
@@ -790,24 +645,7 @@
   "accent": "#c77dff",
   "sub": "Golden 90s",
   "ids": [],
-  "names": [
-   [
-    "Gharana Mogudu",
-    1992
-   ],
-   [
-    "Pelli Sandadi",
-    1996
-   ],
-   [
-    "Ninne Pelladata",
-    1996
-   ],
-   [
-    "Samarasimha Reddy",
-    1999
-   ]
-  ],
+  "names": [],
   "type": "movie"
  },
  {
@@ -818,24 +656,7 @@
   "accent": "#e0b070",
   "sub": "Before 1990",
   "ids": [],
-  "names": [
-   [
-    "Mayabazar",
-    1957
-   ],
-   [
-    "Shiva",
-    1989
-   ],
-   [
-    "Sankarabharanam",
-    1980
-   ],
-   [
-    "Jagadeka Veerudu Athiloka Sundari",
-    1990
-   ]
-  ],
+  "names": [],
   "type": "movie"
  },
  {
