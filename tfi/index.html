@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Telugu Movies addon for Nuvio</title>
+<meta name="description" content="Telugu cinema lists for Nuvio and Stremio: latest, popular and the best of each decade.">
+<meta property="og:title" content="Telugu Movies addon for Nuvio"><meta property="og:description" content="Latest, popular and the best of each decade. Free, one tap install.">
+<meta property="og:image" content="https://sunilwithyou.github.io/Desi-shows-/tfi/tfi-te.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#160609">
+<style>
+*{box-sizing:border-box;margin:0}
+body{font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff6ea;background:#160609 url(bg.jpg) 72% top/auto 520px no-repeat;min-height:100vh}
+.wash{background:linear-gradient(rgba(22,6,9,0) 120px,#160609 510px);padding:max(230px,30vh) 18px 48px}
+main{max-width:640px;margin:auto}
+h1{font-size:clamp(34px,10vw,52px);line-height:1.05;letter-spacing:-.03em;font-weight:800;text-shadow:0 2px 24px rgba(22,6,9,.7)}
+.lead{margin:12px 0 22px;font-size:17px;max-width:34em;text-shadow:0 1px 10px #160609}
+.glass{background:rgba(60,24,22,.55);-webkit-backdrop-filter:blur(22px) saturate(150%);backdrop-filter:blur(22px) saturate(150%);border:1px solid rgba(255,214,170,.18);border-radius:24px;padding:18px}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:54px;border-radius:16px;border:0;font:inherit;font-weight:700;font-size:17px;cursor:pointer;text-decoration:none}
+.go{background:#ffab3d;color:#2a0c04}.cp{background:rgba(255,235,210,.12);color:#fff6ea;margin-top:10px}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.url{margin-top:14px;font:13px/1.4 ui-monospace,monospace;word-break:break-all;color:#f3cfa6;user-select:all}
+h2{font-size:21px;letter-spacing:-.01em;margin:36px 0 12px}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:10px}.g img{width:100%;aspect-ratio:16/9;border-radius:14px;display:block}
+ol{padding-left:22px}li{margin:6px 0}
+.n{color:#e2c3a6;font-size:14.5px;margin-top:28px}.n p{margin-bottom:8px}a{color:#ffc46b}
+</style></head><body><div class="wash"><main>
+<h1>Telugu movies, decade by decade</h1>
+<p class="lead">A free addon for Nuvio and Stremio. <span id="st">Latest releases, popular picks and the best of each decade, updated every week.</span></p>
+<div class="glass">
+<a class="btn go" href="stremio://sunilwithyou.github.io/Desi-shows-/tfi/manifest.json">Install in Nuvio</a>
+<button class="btn cp" id="cp">Copy addon link</button>
+<p class="url" id="u">https://sunilwithyou.github.io/Desi-shows-/tfi/manifest.json</p>
+</div>
+<h2>If the install button does nothing</h2>
+<ol><li>Tap <b>Copy addon link</b>.</li><li>In Nuvio, open <b>Settings</b>, then <b>Addons</b>.</li><li>Paste the link and tap <b>Install</b>.</li></ol>
+<h2>What you get</h2>
+<div class="g"><img src="tfi-te.jpg" alt="Latest and popular Telugu movies"><img src="tfi-bb-2020s.jpg" alt="Telugu 2020s"><img src="tfi-bb-2010s.jpg" alt="Telugu 2010s"><img src="tfi-bb-2000s.jpg" alt="Telugu 2000s"><img src="tfi-bb-90s.jpg" alt="Telugu 90s"><img src="tfi-bb-old.jpg" alt="Telugu classics, before 1990"></div>
+<div class="n"><p>This addon only lists movies. It has no streams or video files.</p><p>Titles come from Wikidata. Posters and ratings come from Stremio's Cinemeta. This is a fan project, not made by Nuvio or Stremio.</p><p>Something missing? <a href="https://github.com/Sunilwithyou/Desi-shows-/issues">Report it on GitHub</a>.</p></div>
+</main></div>
+<script>
+const b=document.getElementById('cp'),u=document.getElementById('u');
+b.onclick=async()=>{let ok=true;try{await navigator.clipboard.writeText(u.textContent)}catch(e){const r=document.createRange();r.selectNodeContents(u);const s=getSelection();s.removeAllRanges();s.addRange(r);try{ok=document.execCommand('copy')}catch(_){ok=false}}
+b.textContent=ok?'Link copied':'Press and hold the link below to copy';setTimeout(()=>b.textContent='Copy addon link',2500)};
+fetch('stats.json').then(r=>r.json()).then(s=>{document.getElementById('st').textContent=s.movies.toLocaleString('en-IN')+' movies: latest releases, popular picks and the best of each decade. Updated every week.'}).catch(()=>{});
+</script></body></html>
