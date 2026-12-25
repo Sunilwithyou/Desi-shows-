@@ -1,0 +1,336 @@
+[
+  {
+    "id": "community.tfi.movies",
+    "title": "TFI Movies",
+    "backdropImageUrl": null,
+    "pinToTop": false,
+    "focusGlowEnabled": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "folders": [
+      {
+        "id": "community.tfi.movies.te",
+        "title": "Telugu Movies",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-te.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-te.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "LIST",
+            "title": "Telugu Movies",
+            "tmdbId": 8706448,
+            "mediaType": "MOVIE",
+            "sortBy": "original"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "community.tfi.movies.south",
+        "title": "Telugu Dubbed: South",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-south.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-south.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "LIST",
+            "title": "Telugu Dubbed: South",
+            "tmdbId": 8706449,
+            "mediaType": "MOVIE",
+            "sortBy": "original"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "community.tfi.movies.en",
+        "title": "Telugu Dubbed: English",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-en.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-en.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "LIST",
+            "title": "Telugu Dubbed: English",
+            "tmdbId": 8706450,
+            "mediaType": "MOVIE",
+            "sortBy": "original"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "community.tfi.movies.hi",
+        "title": "Telugu Dubbed: Hindi",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-hi.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-hi.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "LIST",
+            "title": "Telugu Dubbed: Hindi",
+            "tmdbId": 8706451,
+            "mediaType": "MOVIE",
+            "sortBy": "original"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "community.tfi.movies.te-tv",
+        "title": "Telugu Series",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-te-tv.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-te-tv.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "LIST",
+            "title": "Telugu Series",
+            "tmdbId": 8713247,
+            "mediaType": "TV",
+            "sortBy": "original"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "community.tfi.movies.south-tv",
+        "title": "Telugu Dubbed Series: South",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-south-tv.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-south-tv.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "LIST",
+            "title": "Telugu Dubbed Series: South",
+            "tmdbId": 8713248,
+            "mediaType": "TV",
+            "sortBy": "original"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "community.tfi.movies.en-tv",
+        "title": "Telugu Dubbed Series: English",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-en-tv.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-en-tv.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "LIST",
+            "title": "Telugu Dubbed Series: English",
+            "tmdbId": 8713249,
+            "mediaType": "TV",
+            "sortBy": "original"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "community.tfi.movies.hi-tv",
+        "title": "Telugu Dubbed Series: Hindi",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-hi-tv.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-hi-tv.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "LIST",
+            "title": "Telugu Dubbed Series: Hindi",
+            "tmdbId": 8713250,
+            "mediaType": "TV",
+            "sortBy": "original"
+          }
+        ],
+        "catalogSources": []
+      }
+    ]
+  },
+  {
+    "id": "community.tfi.blockbusters",
+    "title": "Telugu Blockbusters",
+    "backdropImageUrl": null,
+    "pinToTop": false,
+    "focusGlowEnabled": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "folders": [
+      {
+        "id": "community.tfi.blockbusters.bb-2020s",
+        "title": "Telugu Blockbusters: 2020s",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-bb-2020s.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-bb-2020s.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "LIST",
+            "title": "Telugu Blockbusters: 2020s",
+            "tmdbId": 8724788,
+            "mediaType": "MOVIE",
+            "sortBy": "original"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "community.tfi.blockbusters.bb-2010s",
+        "title": "Telugu Blockbusters: 2010s",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-bb-2010s.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-bb-2010s.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "LIST",
+            "title": "Telugu Blockbusters: 2010s",
+            "tmdbId": 8724789,
+            "mediaType": "MOVIE",
+            "sortBy": "original"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "community.tfi.blockbusters.bb-2000s",
+        "title": "Telugu Blockbusters: 2000s",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-bb-2000s.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-bb-2000s.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "LIST",
+            "title": "Telugu Blockbusters: 2000s",
+            "tmdbId": 8724790,
+            "mediaType": "MOVIE",
+            "sortBy": "original"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "community.tfi.blockbusters.bb-90s",
+        "title": "Telugu Blockbusters: 90s",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-bb-90s.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-bb-90s.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "LIST",
+            "title": "Telugu Blockbusters: 90s",
+            "tmdbId": 8724791,
+            "mediaType": "MOVIE",
+            "sortBy": "original"
+          }
+        ],
+        "catalogSources": []
+      },
+      {
+        "id": "community.tfi.blockbusters.bb-old",
+        "title": "Telugu Blockbusters: Before 1990",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "coverEmoji": null,
+        "coverImageUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-bb-old.jpg",
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://raw.githubusercontent.com/Sunilwithyou/Desi-shows-/main/covers/tfi-bb-old.jpg",
+        "titleLogoUrl": null,
+        "heroVideoUrl": null,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "LIST",
+            "title": "Telugu Blockbusters: Before 1990",
+            "tmdbId": 8724792,
+            "mediaType": "MOVIE",
+            "sortBy": "original"
+          }
+        ],
+        "catalogSources": []
+      }
+    ]
+  }
+]
