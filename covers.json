@@ -1,0 +1,519 @@
+[
+ {
+  "id": "netflix",
+  "badge": "POPULAR IN INDIA",
+  "t1": "Netflix",
+  "t2": "Shows",
+  "accent": "#ff2d3d",
+  "sub": "Telugu \u00b7 Hindi \u00b7 Tamil & more",
+  "ids": [
+   "tt15471900",
+   "tt6077448",
+   "tt9398466",
+   "tt9432978",
+   "tt15204292"
+  ]
+ },
+ {
+  "id": "prime",
+  "badge": "POPULAR IN INDIA",
+  "t1": "Prime Video",
+  "t2": "Shows",
+  "accent": "#2fc1ff",
+  "sub": "Telugu \u00b7 Hindi \u00b7 Tamil & more",
+  "ids": [
+   "tt6473300",
+   "tt12004706",
+   "tt9544034",
+   "tt9680440",
+   "tt19868374"
+  ]
+ },
+ {
+  "id": "jiohotstar",
+  "badge": "POPULAR IN INDIA",
+  "t1": "JioHotstar",
+  "t2": "Shows",
+  "accent": "#4d7cff",
+  "sub": "Telugu \u00b7 Hindi \u00b7 Tamil & more",
+  "ids": [
+   "tt7805494",
+   "tt11854694",
+   "tt12448030",
+   "tt27412343",
+   "tt9095260"
+  ]
+ },
+ {
+  "id": "zee5",
+  "badge": "POPULAR IN INDIA",
+  "t1": "ZEE5",
+  "t2": "Shows",
+  "accent": "#c53bff",
+  "sub": "Telugu \u00b7 Hindi \u00b7 Tamil & more",
+  "ids": [
+   "tt32047599",
+   "tt25966494"
+  ]
+ },
+ {
+  "id": "sonyliv",
+  "badge": "POPULAR IN INDIA",
+  "t1": "SonyLIV",
+  "t2": "Shows",
+  "accent": "#ffb020",
+  "sub": "Telugu \u00b7 Hindi \u00b7 Tamil & more",
+  "ids": [
+   "tt12392504",
+   "tt10530900",
+   "tt13868972",
+   "tt16385150"
+  ]
+ },
+ {
+  "id": "aha",
+  "badge": "POPULAR IN INDIA",
+  "t1": "aha",
+  "t2": "Shows",
+  "accent": "#ff7a1a",
+  "sub": "Telugu \u00b7 Hindi \u00b7 Tamil & more",
+  "ids": [
+   "tt15697242",
+   "tt18336500",
+   "tt14932842"
+  ]
+ },
+ {
+  "id": "sunnxt",
+  "badge": "POPULAR IN INDIA",
+  "t1": "Sun NXT",
+  "t2": "Shows",
+  "accent": "#ffc400",
+  "sub": "Telugu \u00b7 Hindi \u00b7 Tamil & more",
+  "ids": []
+ },
+ {
+  "id": "talk",
+  "badge": "DESI SHOWS",
+  "t1": "Talk",
+  "t2": "Shows",
+  "accent": "#2ee6c8",
+  "sub": "Celebrity chats & interviews",
+  "ids": [
+   "tt15697242",
+   "tt0445883",
+   "tt30003786",
+   "tt12363280"
+  ]
+ },
+ {
+  "id": "realitybb",
+  "badge": "DESI SHOWS",
+  "t1": "Reality &",
+  "t2": "Bigg Boss",
+  "accent": "#ffcc00",
+  "sub": "Telugu \u00b7 Hindi \u00b7 Tamil",
+  "ids": [
+   "tt7805494",
+   "tt1281973",
+   "tt7084920",
+   "tt0486068"
+  ]
+ },
+ {
+  "id": "comedy",
+  "badge": "DESI SHOWS",
+  "t1": "Comedy",
+  "t2": "Shows",
+  "accent": "#fbbf24",
+  "sub": "Fun & laughter",
+  "ids": [
+   "tt9810328",
+   "tt30003786",
+   "tt12004706",
+   "tt10530900"
+  ]
+ },
+ {
+  "id": "te-popular",
+  "badge": "POPULAR IN TELUGU",
+  "t1": "Popular",
+  "t2": "Shows",
+  "accent": "#ff3d8b",
+  "sub": "Telugu shows",
+  "ids": [
+   "tt15471900",
+   "tt27412343",
+   "tt19868374",
+   "tt29764006"
+  ]
+ },
+ {
+  "id": "te-drama",
+  "badge": "POPULAR IN TELUGU",
+  "t1": "Drama &",
+  "t2": "Serials",
+  "accent": "#a78bfa",
+  "sub": "Telugu shows",
+  "ids": [
+   "tt15128106",
+   "tt19868374",
+   "tt14932842"
+  ]
+ },
+ {
+  "id": "te-soap",
+  "badge": "POPULAR IN TELUGU",
+  "t1": "Daily",
+  "t2": "Serials",
+  "accent": "#60a5fa",
+  "sub": "Telugu shows",
+  "ids": []
+ },
+ {
+  "id": "te-crime",
+  "badge": "POPULAR IN TELUGU",
+  "t1": "Crime &",
+  "t2": "Thriller",
+  "accent": "#f87171",
+  "sub": "Telugu shows",
+  "ids": [
+   "tt32047599",
+   "tt14932842",
+   "tt19868374"
+  ]
+ },
+ {
+  "id": "te-comedy",
+  "badge": "POPULAR IN TELUGU",
+  "t1": "Comedy",
+  "t2": "Shows",
+  "accent": "#fbbf24",
+  "sub": "Telugu shows",
+  "ids": [
+   "tt9810328",
+   "tt29764006",
+   "tt27412343"
+  ]
+ },
+ {
+  "id": "te-family",
+  "badge": "POPULAR IN TELUGU",
+  "t1": "Family",
+  "t2": "Shows",
+  "accent": "#34d399",
+  "sub": "Telugu shows",
+  "ids": [
+   "tt29764006",
+   "tt27412343"
+  ]
+ },
+ {
+  "id": "te-talk",
+  "badge": "POPULAR IN TELUGU",
+  "t1": "Talk",
+  "t2": "Shows",
+  "accent": "#2ee6c8",
+  "sub": "Telugu shows",
+  "ids": [
+   "tt15697242",
+   "tt12363280"
+  ]
+ },
+ {
+  "id": "te-reality",
+  "badge": "POPULAR IN TELUGU",
+  "t1": "Reality",
+  "t2": "Shows",
+  "accent": "#ffa21f",
+  "sub": "Telugu shows",
+  "ids": [
+   "tt7805494",
+   "tt18336500",
+   "tt9810328"
+  ]
+ },
+ {
+  "id": "te-kids",
+  "badge": "POPULAR IN TELUGU",
+  "t1": "Kids",
+  "t2": "Shows",
+  "accent": "#f472b6",
+  "sub": "Telugu shows",
+  "ids": []
+ },
+ {
+  "id": "te-top",
+  "badge": "POPULAR IN TELUGU",
+  "t1": "Top",
+  "t2": "Rated",
+  "accent": "#ffd166",
+  "sub": "Telugu shows",
+  "ids": [
+   "tt29764006",
+   "tt15471900",
+   "tt15697242"
+  ]
+ },
+ {
+  "id": "hi-popular",
+  "badge": "POPULAR IN HINDI",
+  "t1": "Popular",
+  "t2": "Shows",
+  "accent": "#ff3d8b",
+  "sub": "Hindi shows",
+  "ids": [
+   "tt6473300",
+   "tt12004706",
+   "tt9544034"
+  ]
+ },
+ {
+  "id": "hi-drama",
+  "badge": "POPULAR IN HINDI",
+  "t1": "Drama &",
+  "t2": "Serials",
+  "accent": "#a78bfa",
+  "sub": "Hindi shows",
+  "ids": [
+   "tt6077448",
+   "tt15204292",
+   "tt16296870"
+  ]
+ },
+ {
+  "id": "hi-soap",
+  "badge": "POPULAR IN HINDI",
+  "t1": "Daily",
+  "t2": "Serials",
+  "accent": "#60a5fa",
+  "sub": "Hindi shows",
+  "ids": []
+ },
+ {
+  "id": "hi-crime",
+  "badge": "POPULAR IN HINDI",
+  "t1": "Crime &",
+  "t2": "Thriller",
+  "accent": "#f87171",
+  "sub": "Hindi shows",
+  "ids": [
+   "tt9398466",
+   "tt9680440",
+   "tt9095260"
+  ]
+ },
+ {
+  "id": "hi-comedy",
+  "badge": "POPULAR IN HINDI",
+  "t1": "Comedy",
+  "t2": "Shows",
+  "accent": "#fbbf24",
+  "sub": "Hindi shows",
+  "ids": [
+   "tt12004706",
+   "tt10530900",
+   "tt30003786"
+  ]
+ },
+ {
+  "id": "hi-family",
+  "badge": "POPULAR IN HINDI",
+  "t1": "Family",
+  "t2": "Shows",
+  "accent": "#34d399",
+  "sub": "Hindi shows",
+  "ids": [
+   "tt10530900",
+   "tt12004706",
+   "tt9432978"
+  ]
+ },
+ {
+  "id": "hi-talk",
+  "badge": "POPULAR IN HINDI",
+  "t1": "Talk",
+  "t2": "Shows",
+  "accent": "#2ee6c8",
+  "sub": "Hindi shows",
+  "ids": [
+   "tt0445883",
+   "tt5747326",
+   "tt30003786"
+  ]
+ },
+ {
+  "id": "hi-reality",
+  "badge": "POPULAR IN HINDI",
+  "t1": "Reality",
+  "t2": "Shows",
+  "accent": "#ffa21f",
+  "sub": "Hindi shows",
+  "ids": [
+   "tt1281973",
+   "tt0486068",
+   "tt16385150"
+  ]
+ },
+ {
+  "id": "hi-kids",
+  "badge": "POPULAR IN HINDI",
+  "t1": "Kids",
+  "t2": "Shows",
+  "accent": "#f472b6",
+  "sub": "Hindi shows",
+  "ids": []
+ },
+ {
+  "id": "hi-top",
+  "badge": "POPULAR IN HINDI",
+  "t1": "Top",
+  "t2": "Rated",
+  "accent": "#ffd166",
+  "sub": "Hindi shows",
+  "ids": [
+   "tt12392504",
+   "tt12004706",
+   "tt9544034"
+  ]
+ },
+ {
+  "id": "ta-popular",
+  "badge": "POPULAR IN TAMIL",
+  "t1": "Popular",
+  "t2": "Shows",
+  "accent": "#ff3d8b",
+  "sub": "Tamil shows",
+  "ids": [
+   "tt20873118",
+   "tt21908550",
+   "tt25966494"
+  ]
+ },
+ {
+  "id": "ta-drama",
+  "badge": "POPULAR IN TAMIL",
+  "t1": "Drama &",
+  "t2": "Serials",
+  "accent": "#a78bfa",
+  "sub": "Tamil shows",
+  "ids": [
+   "tt25966494",
+   "tt20873118"
+  ]
+ },
+ {
+  "id": "ta-soap",
+  "badge": "POPULAR IN TAMIL",
+  "t1": "Daily",
+  "t2": "Serials",
+  "accent": "#60a5fa",
+  "sub": "Tamil shows",
+  "ids": []
+ },
+ {
+  "id": "ta-crime",
+  "badge": "POPULAR IN TAMIL",
+  "t1": "Crime &",
+  "t2": "Thriller",
+  "accent": "#f87171",
+  "sub": "Tamil shows",
+  "ids": [
+   "tt20873118",
+   "tt21908550"
+  ]
+ },
+ {
+  "id": "ta-comedy",
+  "badge": "POPULAR IN TAMIL",
+  "t1": "Comedy",
+  "t2": "Shows",
+  "accent": "#fbbf24",
+  "sub": "Tamil shows",
+  "ids": [
+   "tt13464516"
+  ]
+ },
+ {
+  "id": "ta-family",
+  "badge": "POPULAR IN TAMIL",
+  "t1": "Family",
+  "t2": "Shows",
+  "accent": "#34d399",
+  "sub": "Tamil shows",
+  "ids": [
+   "tt25966494"
+  ]
+ },
+ {
+  "id": "ta-talk",
+  "badge": "POPULAR IN TAMIL",
+  "t1": "Talk",
+  "t2": "Shows",
+  "accent": "#2ee6c8",
+  "sub": "Tamil shows",
+  "ids": []
+ },
+ {
+  "id": "ta-reality",
+  "badge": "POPULAR IN TAMIL",
+  "t1": "Reality",
+  "t2": "Shows",
+  "accent": "#ffa21f",
+  "sub": "Tamil shows",
+  "ids": [
+   "tt7084920",
+   "tt13464516",
+   "tt10793832"
+  ]
+ },
+ {
+  "id": "ta-kids",
+  "badge": "POPULAR IN TAMIL",
+  "t1": "Kids",
+  "t2": "Shows",
+  "accent": "#f472b6",
+  "sub": "Tamil shows",
+  "ids": []
+ },
+ {
+  "id": "ta-top",
+  "badge": "POPULAR IN TAMIL",
+  "t1": "Top",
+  "t2": "Rated",
+  "accent": "#ffd166",
+  "sub": "Tamil shows",
+  "ids": [
+   "tt20873118",
+   "tt21908550",
+   "tt25966494"
+  ]
+ },
+ {
+  "id": "telugu",
+  "badge": "EVERY OTT",
+  "t1": "Telugu",
+  "t2": "Shows",
+  "accent": "#ff3d8b",
+  "sub": "",
+  "ids": []
+ },
+ {
+  "id": "hindi",
+  "badge": "EVERY OTT",
+  "t1": "Hindi",
+  "t2": "Shows",
+  "accent": "#ff3d8b",
+  "sub": "",
+  "ids": []
+ },
+ {
+  "id": "tamil",
+  "badge": "EVERY OTT",
+  "t1": "Tamil",
+  "t2": "Shows",
+  "accent": "#ff3d8b",
+  "sub": "",
+  "ids": []
+ }
+]
