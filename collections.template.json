@@ -4,7 +4,7 @@
     "title": "Desi OTT",
     "viewMode": "TABBED_GRID",
     "showAllTab": true,
-    "pinToTop": true,
+    "pinToTop": false,
     "folders": [
       {
         "id": "desi-ott-netflix",
