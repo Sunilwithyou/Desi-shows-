@@ -845,7 +845,10 @@
   "t2": "Serials",
   "accent": "#ff9f1a",
   "sub": "Star Maa · Zee Telugu · ETV · Gemini",
-  "ids": [],
+  "ids": [
+   "tt29930256",
+   "tt9216888"
+  ],
   "names": [
    [
     "Brahmamudi",
@@ -878,7 +881,8 @@
   "accent": "#2ee6c8",
   "sub": "Celebrity chats & interviews",
   "ids": [
-   "tt15697242"
+   "tt15697242",
+   "tt12363280"
   ],
   "names": [
    [
