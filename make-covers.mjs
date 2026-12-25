@@ -34,7 +34,8 @@ async function findIds(names, type) {
       const d = await r.json(); const m = d.metas || [];
       const norm = t => String(t || '').toLowerCase().replace(/[^a-z0-9]/g, '');
       const hit = m.find(v => norm(v.name) === norm(q) && (!y || String(v.releaseInfo || v.year || '').startsWith(String(y))))
-        || m.find(v => !y || String(v.releaseInfo || v.year || '').startsWith(String(y)));
+        || m.find(v => norm(v.name) === norm(q))
+        || m.find(v => norm(v.name).startsWith(norm(q)) && (!y || String(v.releaseInfo || v.year || '').startsWith(String(y))));
       if (hit && hit.id && hit.id.startsWith('tt')) out.push(hit.id);
     } catch { }
   }
